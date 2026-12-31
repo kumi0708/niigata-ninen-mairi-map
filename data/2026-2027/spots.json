@@ -31,9 +31,25 @@
       },
       {
         "label": "当年案内",
-        "value": "令和8年度の年越し大祓を公式掲載。2026年12月31日〜2027年1月の参拝・授与所の時間は未確認、神社へ確認。",
+        "value": "12/30の年越し大祓は終了予定日を経過。12/31〜1月の参拝可能時間・授与所時間は未確認。神社へ確認してください。",
         "source": {
-          "url": "https://osuwasama.jp/",
+          "url": "https://shibata648osuwasama.blog.fc2.com/blog-entry-59.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "新年のご祈祷受付（2027年）",
+        "value": "1/1〜3 9:00〜17:00、1/4・5は企業・法人のみ（一般受付なし）、1/6以降9:00〜16:00。1/15まで予約不要、1/16以降の平日は要予約。一般参拝時間・授与所時間とは別。",
+        "source": {
+          "url": "https://shibata648osuwasama.blog.fc2.com/blog-entry-60.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "お焚き上げ（2026–2027）",
+        "value": "12/31、1/1〜3、1/20に実施予定。持ち込みは1/19まで、1/20以降受付なし。実施時刻は未公表。燃えないものなど対象外品は公式案内を確認。",
+        "source": {
+          "url": "https://shibata648osuwasama.blog.fc2.com/blog-entry-60.html",
           "checked": "2026-12-31"
         }
       }
@@ -48,6 +64,11 @@
         "url": "https://niigata-kankou.or.jp/spot/detail_10166.html",
         "checked": "2026-12-31",
         "title": "県観光協会 諏訪神社"
+      },
+      {
+        "url": "https://shibata648osuwasama.blog.fc2.com/blog-entry-60.html",
+        "checked": "2026-12-31",
+        "title": "諏訪神社公式のお知らせ（2026年12月23日）"
       }
     ]
   },
