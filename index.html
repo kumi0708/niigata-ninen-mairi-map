@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#091111"><meta name="description" content="新潟県内の二年参り・初詣スポット、確認済み参拝予定・アクセス・公式情報を地図で確認。初期表示は新発田市。">
+<title>新潟県 二年参りマップ | 2026–2027</title>
+<link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="styles.css">
+<script defer src="vendor/leaflet.js"></script><script defer src="time.js"></script><script defer src="app.js"></script>
+</head><body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="masthead"><span class="serial"><i></i> NIIGATA CIVIC ATLAS</span><span>SEASON 2026–2027 <b> / </b> JST</span></header>
+<main id="main">
+<section class="hero" aria-label="二年参りガイド">
+<div class="hero-title"><div class="eyebrow"><span>年末年始特別版</span> / NEW YEAR'S EVE GUIDE</div><h1><small>新潟県</small><strong>二年参り<span>マップ</span></strong></h1><p>年をまたぐ、祈りの場所を探そう。</p><p class="subtle">初期表示：新発田市 ／ 県内30市町村の切替に対応</p></div>
+<div class="countdown"><div class="eyebrow">COUNTDOWN / 年越しまで</div><div id="countdown" aria-label="年越しまでの残り時間">--:--:--</div><div id="countdownCaption" class="subtle">時:分:秒 ／ 日本標準時</div><div class="rule"></div><div id="nowJst" class="clock">時刻を取得中</div></div>
+</section>
+<div class="alert-note"><span class="alert-tag">DATA POLICY</span><p>公表された予定・例年の人出です。当日の開場状況や混雑をリアルタイムに取得していません。出発前に公式案内をご確認ください。</p></div>
+<section class="atlas" aria-label="地図とスポット検索">
+<div class="toolbar"><div class="control"><label for="municipality">対象市町村 <small>AREA</small></label><select id="municipality"></select></div><div class="control search-control"><label for="search">神社・寺院名・住所で検索 <small>SEARCH</small></label><input id="search" type="search" placeholder="例：諏訪神社・新発田市" autocomplete="off"></div><button type="button" id="tonight" aria-pressed="false"><span>今夜の二年参り</span><small>確認済みの夜間予定のみ</small></button><button type="button" id="reset">条件をリセット</button></div>
+<div class="atlas-heading"><h2><span class="sec-no">01</span><span id="areaTitle">新発田市</span> <small>地図・参拝情報</small></h2><div id="coverage" class="coverage" aria-live="polite">読み込み中</div></div>
+<div class="layout">
+<section class="map-section" aria-label="参拝スポットの地図"><div class="map-toolbar"><span><b>地理院地図</b> / 確認済み座標のみ</span><button type="button" id="fit">表示範囲へ</button></div><div id="map" aria-label="地図：マーカーを選択するとスポット詳細へ"></div><p id="mapNotice" class="map-notice" hidden></p><div class="legend"><span><i class="legend-open"></i>予定時間内</span><span><i class="legend-planned"></i>予定あり</span><span><i class="legend-unknown"></i>時間未確認</span><span>※座標・時間は別々に確認</span></div></section>
+<section class="list-section" aria-label="参拝スポット一覧"><div id="listSummary" class="list-heading" aria-live="polite">読み込み中</div><div id="spots" class="spots"></div></section>
+</div></section>
+<section class="foot-note"><h2><span class="sec-no">02</span> この地図について</h2><div><p>二年参りは大晦日から元日に年をまたいで行う参拝です。夜間予定フィルタには2026–2027年の参拝時間が公式に確認でき、12月31日20時から1月1日5時までに重なるスポットだけが表示されます。授与所や催しの時間を参拝時間とはみなしません。</p><p>座標が確認できないスポットは一覧のみ掲載。人出は資料に記載された年・定義のまま表示し、混雑予測はしません。未収録の市町村・詳細項目は未確認です。県・自治体・神社・観光団体の出典を各スポットに表示します。</p><p>出発前に：<a href="https://www.pref.niigata.lg.jp/site/kenkei/2nen-mairi.html" target="_blank" rel="noopener noreferrer">新潟県警・二年参り案内</a> ／ <a href="https://traininfo.jreast.co.jp/train_info/shinetsu.aspx" target="_blank" rel="noopener noreferrer">JR東日本 信越エリア運行情報</a> ／ <a href="https://www.niigata-kotsu.co.jp/~noriai/news/infomation/2026/nenmatsu2026-2027/operation.html" target="_blank" rel="noopener noreferrer">新潟交通 年末年始運行案内</a> ／ <a href="https://www.pref.niigata.lg.jp/sec/dobokukanri/1245960070520.html" target="_blank" rel="noopener noreferrer">県 冬季道路情報</a> ／ <a href="https://niigata-kankou.or.jp/pickup/hatsumode/" target="_blank" rel="noopener noreferrer">県観光ナビ 初詣特集</a></p><p>非公式の市民向けアプリ。位置情報取得・アカウント登録・広告なし。地図タイル提供元には通常のアクセス情報が送信されます。<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">地理院タイルについて</a> ／ <a href="https://github.com/kumi0708/niigata-ninen-mairi-map" target="_blank" rel="noopener noreferrer">GitHub・技術情報</a></p></div></section>
+</main><footer><span>NIIGATA CIVIC ATLAS</span> <span>年次データ / 2026–2027 edition</span></footer>
+</body></html>

@@ -1,0 +1,2579 @@
+[
+  {
+    "id": "shibata-suwa",
+    "name": "新発田総鎮守 諏訪神社",
+    "municipality": "新発田市",
+    "address": "新発田市諏訪町1-8-9",
+    "officialUrl": "https://osuwasama.jp/",
+    "lat": 37.944515,
+    "lon": 139.332135,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_10166.html",
+      "checked": "2026-12-31"
+    },
+    "phone": "0254-22-2339",
+    "details": [
+      {
+        "label": "例年人出",
+        "value": "約3万人（県観光協会、対象年記載なし。2027年予測ではない）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_10166.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通・駐車場",
+        "value": "JR新発田駅徒歩3分、普通車50台（通常時・年末年始は要確認）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_10166.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "当年案内",
+        "value": "令和8年度の年越し大祓を公式掲載。2026年12月31日〜2027年1月の参拝・授与所の時間は未確認、神社へ確認。",
+        "source": {
+          "url": "https://osuwasama.jp/",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://osuwasama.jp/",
+        "checked": "2026-12-31",
+        "title": "諏訪神社公式"
+      },
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_10166.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会 諏訪神社"
+      }
+    ]
+  },
+  {
+    "id": "shibata-sugatani",
+    "name": "菅谷不動尊",
+    "municipality": "新発田市",
+    "address": "新発田市菅谷860",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_5515.html",
+    "lat": 37.97955687,
+    "lon": 139.4122164,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_5515.html",
+      "checked": "2026-12-31"
+    },
+    "details": [
+      {
+        "label": "例年人出",
+        "value": "約1万人（対象年記載なし）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_5515.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通・駐車場",
+        "value": "新発田駅から車20分、普通車駐車場あり（年末年始要確認）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_5515.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_5515.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会 菅谷不動尊"
+      }
+    ]
+  },
+  {
+    "id": "shibata-susanoo",
+    "name": "須佐之男神社（天王神社）",
+    "municipality": "新発田市",
+    "address": "新発田市天王",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_10163.html",
+    "lat": 37.897125,
+    "lon": 139.27083,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_10163.html",
+      "checked": "2026-12-31"
+    },
+    "details": [
+      {
+        "label": "例年人出",
+        "value": "約500人（対象年記載なし）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_10163.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通・駐車場",
+        "value": "JR新発田駅から車30分、普通車駐車場あり（年末年始要確認）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_10163.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_10163.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会 須佐之男神社"
+      }
+    ]
+  },
+  {
+    "id": "tainai-okura",
+    "name": "大藏神社",
+    "municipality": "胎内市",
+    "address": "胎内市下館1778",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_14434.html",
+    "lat": 38.07029,
+    "lon": 139.4501,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_14434.html",
+      "checked": "2026-12-31"
+    },
+    "phone": "0254-47-2832",
+    "worship": [
+      {
+        "start": "2026-12-31T23:00:00+09:00",
+        "end": "2027-01-01T02:30:00+09:00",
+        "label": "二年参り",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_14434.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "start": "2027-01-01T05:30:00+09:00",
+        "end": "2027-01-01T08:00:00+09:00",
+        "label": "初詣",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_14434.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "start": "2027-01-01T11:00:00+09:00",
+        "end": "2027-01-01T16:00:00+09:00",
+        "label": "初詣",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_14434.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "details": [
+      {
+        "label": "授与品・祈祷",
+        "value": "御朱印なし。御守・破魔矢あり。祈祷受付あり。授与所時間は別途未確認。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_14434.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "例年人出",
+        "value": "約200人（対象年記載なし）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_14434.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通・駐車場",
+        "value": "中条駅から車10分、駐車場あり。階段約150段。足腰の悪い人は社殿裏の駐車場も利用可能。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_14434.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_14434.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会 2026–2027二年参り・初詣"
+      }
+    ]
+  },
+  {
+    "id": "tainai-kannon",
+    "name": "越後胎内観音像",
+    "municipality": "胎内市",
+    "address": "胎内市下赤谷384-1",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_7283.html",
+    "lat": 38.062943,
+    "lon": 139.451823,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_7283.html",
+      "checked": "2026-12-31"
+    },
+    "phone": "0254-47-2965",
+    "details": [
+      {
+        "label": "催し",
+        "value": "2026/12/31 23:00から除夜の鐘（終了時刻・参拝時間は未確認）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_7283.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通・駐車場",
+        "value": "中条駅から車10分、駐車場あり",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_7283.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_7283.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会 2026除夜の鐘"
+      }
+    ]
+  },
+  {
+    "id": "murakami-fujimoto",
+    "name": "藤基神社",
+    "municipality": "村上市",
+    "address": "村上市三之町11-12",
+    "officialUrl": "https://fujimotojinja.jp/hatsumode-2027/?ym=2026-12",
+    "lat": 38.221653,
+    "lon": 139.479904,
+    "locationSource": {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%96%B0%E6%BD%9F%E7%9C%8C%E6%9D%91%E4%B8%8A%E5%B8%82%E4%B8%89%E4%B9%8B%E7%94%BA11-12",
+      "checked": "2026-12-31",
+      "title": "国土地理院の住所検索（一致住所の代表位置・入口ではない）"
+    },
+    "phone": "0254-52-4781",
+    "details": [
+      {
+        "label": "新年祈祷",
+        "value": "2027/1/1〜3 予約不要・社頭受付順。1/4以降 予約優先。参拝時間は未確認。",
+        "source": {
+          "url": "https://fujimotojinja.jp/hatsumode-2027/?ym=2026-12",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通・駐車場",
+        "value": "村上駅徒歩20分または車5分、駐車場あり",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_13438.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://fujimotojinja.jp/hatsumode-2027/?ym=2026-12",
+        "checked": "2026-12-31",
+        "title": "藤基神社 令和9年初詣案内"
+      },
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_13438.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会 藤基神社"
+      }
+    ]
+  },
+  {
+    "id": "murakami-haguro",
+    "name": "西奈弥羽黒神社",
+    "municipality": "村上市",
+    "address": "村上市羽黒町6-16",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_7176.html",
+    "lat": 38.224224,
+    "lon": 139.484825,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_7176.html",
+      "checked": "2026-12-31"
+    },
+    "phone": "0254-52-3617",
+    "details": [
+      {
+        "label": "交通・駐車場",
+        "value": "JR村上駅徒歩20分または車5分、普通車駐車場あり",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_7176.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_7176.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会 西奈弥羽黒神社"
+      },
+      {
+        "url": "https://niigata-kankou.or.jp/pickup/hatsumode/",
+        "checked": "2026-12-31",
+        "title": "2027年初詣特集掲載"
+      }
+    ]
+  },
+  {
+    "id": "agano-asaiino",
+    "name": "旦飯野神社",
+    "municipality": "阿賀野市",
+    "address": "阿賀野市宮下968",
+    "officialUrl": "https://asaiino-jinja.or.jp/",
+    "lat": 37.820232,
+    "lon": 139.258759,
+    "locationSource": {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%96%B0%E6%BD%9F%E7%9C%8C%E9%98%BF%E8%B3%80%E9%87%8E%E5%B8%82%E5%AE%AE%E4%B8%8B968",
+      "checked": "2026-12-31",
+      "title": "国土地理院の住所検索（一致住所の代表位置・入口ではない）"
+    },
+    "phone": "0250-62-4755",
+    "details": [
+      {
+        "label": "催し",
+        "value": "12/31 23:50〜1/1 0:30 除夜祭・歳旦祭YouTubeライブ配信。現地参拝可能時間とは異なる。",
+        "source": {
+          "url": "https://asaiino-jinja.or.jp/news/important/2331/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "駐車場",
+        "value": "12/31〜1/4は第1〜3駐車場を高齢者・障がい者等・ご祈祷予約者専用とする。一般は第4・大・臨時駐車場へ。満車時は駐車待ち禁止。",
+        "source": {
+          "url": "https://asaiino-jinja.or.jp/news/info/2329/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "例年混雑",
+        "value": "公式は混雑のため三が日を避けての来訪を推奨。現在の混雑状況ではない。",
+        "source": {
+          "url": "https://asaiino-jinja.or.jp/",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://asaiino-jinja.or.jp/",
+        "checked": "2026-12-31",
+        "title": "旦飯野神社公式"
+      },
+      {
+        "url": "https://asaiino-jinja.or.jp/news/info/2329/",
+        "checked": "2026-12-31",
+        "title": "2026年12月29日初詣駐車場案内"
+      },
+      {
+        "url": "https://asaiino-jinja.or.jp/news/important/2331/",
+        "checked": "2026-12-31",
+        "title": "2026年12月30日除夜祭・歳旦祭配信案内"
+      }
+    ]
+  },
+  {
+    "id": "gosen-hachimangu",
+    "name": "五泉八幡宮",
+    "municipality": "五泉市",
+    "address": "五泉市宮町5-46（市観光協会の年末年始案内は5-45）",
+    "officialUrl": "https://gosen-kankou.niigata.jp/information/9593/",
+    "lat": 37.7417712,
+    "lon": 139.1739092,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_44790.html",
+      "checked": "2026-12-31"
+    },
+    "phone": "0250-42-3220",
+    "details": [
+      {
+        "label": "催し",
+        "value": "12/31 16:00庭燎浄火祭、18:00大祓式、23:00除夜式。1/1 11:00歳旦祭。12/31〜1/3境内ライトアップ・出店予定（変更あり）。",
+        "source": {
+          "url": "https://gosen-kankou.niigata.jp/information/9593/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "元日祈願受付",
+        "value": "9:00〜10:00、11:30〜17:00。一般参拝時間とは別。",
+        "source": {
+          "url": "https://gosen-kankou.niigata.jp/information/9593/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "お焚き上げ",
+        "value": "御札・御守・破魔矢・熊手・しめ縄・神棚など。人形・ダルマ・その他一般廃棄物は不可。",
+        "source": {
+          "url": "https://gosen-kankou.niigata.jp/information/9593/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通・駐車場",
+        "value": "神社駐車場2箇所、JR北五泉駅徒歩15分",
+        "source": {
+          "url": "https://gosen-kankou.niigata.jp/information/9593/",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://gosen-kankou.niigata.jp/information/9593/",
+        "checked": "2026-12-31",
+        "title": "五泉市観光協会 2026/12/11年末年始案内"
+      },
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_44790.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会 五泉八幡宮"
+      }
+    ]
+  },
+  {
+    "id": "sekikawa-kousagi",
+    "name": "光兎神社",
+    "municipality": "関川村",
+    "address": "関川村宮前39-4",
+    "officialUrl": "https://kousagi-j.jp/",
+    "phone": "0254-64-0095",
+    "details": [
+      {
+        "label": "例年行事",
+        "value": "歳旦祭・除夜祭。今季の時間は未確認。",
+        "source": {
+          "url": "https://sekikawa-kankou.com/nature-park-2/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通・駐車場",
+        "value": "観光協会案内では駐車場なし。JR米坂線坂町〜今泉の代行バス案内を確認。",
+        "source": {
+          "url": "https://sekikawa-kankou.com/nature-park-2/",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kousagi-j.jp/",
+        "checked": "2026-12-31",
+        "title": "光兎神社公式"
+      },
+      {
+        "url": "https://sekikawa-kankou.com/nature-park-2/",
+        "checked": "2026-12-31",
+        "title": "関川村観光協会"
+      }
+    ]
+  },
+  {
+    "id": "seiro-shinmei",
+    "name": "神明社（藤寄）",
+    "municipality": "聖籠町",
+    "address": "聖籠町大字藤寄456番地",
+    "officialUrl": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15307",
+    "details": [
+      {
+        "label": "神社庁登録",
+        "value": "所在地のみ確認。当年の二年参り・参拝時間・駐車場は未確認。",
+        "source": {
+          "url": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15307",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15307",
+        "checked": "2026-12-31",
+        "title": "新潟県神社庁 聖籠町の神社"
+      }
+    ]
+  },
+  {
+    "id": "awashima-hassho",
+    "name": "八所神社",
+    "municipality": "粟島浦村",
+    "address": "粟島浦村内浦地区",
+    "officialUrl": "https://www.vill.awashimaura.lg.jp/about/map",
+    "details": [
+      {
+        "label": "所在地",
+        "value": "村公式マップで島の氏神様として確認。当年の初詣行事・時間は未確認。",
+        "source": {
+          "url": "https://www.vill.awashimaura.lg.jp/about/map",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.vill.awashimaura.lg.jp/about/map",
+        "checked": "2026-12-31",
+        "title": "粟島浦村公式マップ"
+      }
+    ]
+  },
+  {
+    "id": "aga-sumiyoshi",
+    "name": "住吉神社（津川）",
+    "municipality": "阿賀町",
+    "address": "阿賀町津川3396番地1（町公式の境内案内）",
+    "officialUrl": "https://www.town.aga.niigata.jp/info/machizukuri_kanko_info/2971.html",
+    "details": [
+      {
+        "label": "所在地",
+        "value": "町公式が神社境内の所在地を案内。当年の初詣行事・時間は確認できていない。",
+        "source": {
+          "url": "https://www.town.aga.niigata.jp/info/machizukuri_kanko_info/2971.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.town.aga.niigata.jp/info/machizukuri_kanko_info/2971.html",
+        "checked": "2026-12-31",
+        "title": "阿賀町公式 住吉神社境内"
+      }
+    ]
+  },
+  {
+    "id": "tainai-oppouji",
+    "name": "乙宝寺",
+    "municipality": "胎内市",
+    "address": "胎内市乙1112",
+    "officialUrl": "https://oppouji.info/",
+    "phone": "0254-46-2016",
+    "lat": 38.11985628278956,
+    "lon": 139.4030866860539,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_7285.html",
+      "checked": "2026-12-31"
+    },
+    "details": [
+      {
+        "label": "催し",
+        "value": "2026/12/31 22:00〜翌2:00頃 年越しそば（500円、数量限定）。参拝終了時刻ではありません。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_7285.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "二年参り注意",
+        "value": "通常は行事時以外の夜間立入を控えるよう寺院が案内。年中行事には除夜の鐘・二年詣り・交通規制・三重塔点灯を記載。甘酒なし。",
+        "source": {
+          "url": "https://oppouji.info/gyoji.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "当年臨時駐車場",
+        "value": "2027/1/1〜4 乙交流館、1/1〜3 少年自然の家・学校跡。詳細は寺院公式。",
+        "source": {
+          "url": "https://oppouji.info/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "1月祈祷受付",
+        "value": "1/1〜月末 毎日9:00〜15:30、当日受付順。参拝・授与所と異なる。",
+        "source": {
+          "url": "https://oppouji.info/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通",
+        "value": "中条駅から車15分、平木田駅から車10分。通常の駐車場50台あり。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_7285.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_7285.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会 2026年越しそば"
+      },
+      {
+        "url": "https://oppouji.info/",
+        "checked": "2026-12-31",
+        "title": "乙宝寺公式 令和9年臨時駐車場・祈祷"
+      },
+      {
+        "url": "https://oppouji.info/gyoji.html",
+        "checked": "2026-12-31",
+        "title": "乙宝寺年中行事"
+      }
+    ]
+  },
+  {
+    "id": "niigata-hakusan",
+    "name": "新潟総鎮守 白山神社",
+    "municipality": "新潟市",
+    "address": "新潟市中央区一番堀通町1-1",
+    "lat": 37.9153741362895,
+    "lon": 139.0375131368637,
+    "locationSource": {
+      "url": "https://www.nvcb.or.jp/spot/detail_10108.html",
+      "checked": "2026-12-31"
+    },
+    "phone": "025-228-2963",
+    "officialUrl": "https://www.niigatahakusanjinja.or.jp/hatsumoude/",
+    "worship": [
+      {
+        "start": "2026-12-31T06:00:00+09:00",
+        "end": "2027-01-01T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-02T06:00:00+09:00",
+        "end": "2027-01-02T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-03T06:00:00+09:00",
+        "end": "2027-01-03T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-04T06:00:00+09:00",
+        "end": "2027-01-04T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-05T06:00:00+09:00",
+        "end": "2027-01-05T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-06T06:00:00+09:00",
+        "end": "2027-01-06T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-07T06:00:00+09:00",
+        "end": "2027-01-07T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-08T06:00:00+09:00",
+        "end": "2027-01-08T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-09T06:00:00+09:00",
+        "end": "2027-01-09T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-10T06:00:00+09:00",
+        "end": "2027-01-10T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-11T06:00:00+09:00",
+        "end": "2027-01-11T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-12T06:00:00+09:00",
+        "end": "2027-01-12T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-13T06:00:00+09:00",
+        "end": "2027-01-13T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-14T06:00:00+09:00",
+        "end": "2027-01-14T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-15T06:00:00+09:00",
+        "end": "2027-01-15T21:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-16T06:00:00+09:00",
+        "end": "2027-01-16T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-17T06:00:00+09:00",
+        "end": "2027-01-17T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-18T06:00:00+09:00",
+        "end": "2027-01-18T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-19T06:00:00+09:00",
+        "end": "2027-01-19T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-20T06:00:00+09:00",
+        "end": "2027-01-20T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-21T06:00:00+09:00",
+        "end": "2027-01-21T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-22T06:00:00+09:00",
+        "end": "2027-01-22T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-23T06:00:00+09:00",
+        "end": "2027-01-23T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-24T06:00:00+09:00",
+        "end": "2027-01-24T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-25T06:00:00+09:00",
+        "end": "2027-01-25T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-26T06:00:00+09:00",
+        "end": "2027-01-26T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-27T06:00:00+09:00",
+        "end": "2027-01-27T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-28T06:00:00+09:00",
+        "end": "2027-01-28T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-29T06:00:00+09:00",
+        "end": "2027-01-29T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-30T06:00:00+09:00",
+        "end": "2027-01-30T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      },
+      {
+        "start": "2027-01-31T06:00:00+09:00",
+        "end": "2027-01-31T20:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "境内参拝"
+      }
+    ],
+    "details": [
+      {
+        "label": "参拝",
+        "value": "境内：12/31 6:00～1/1 21:00、1/2～15 6:00～21:00、1/16～31 6:00～20:00。境外からの参拝は24時間可。",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "授与所",
+        "value": "12/31 9:00～1/1 20:00、1/2以降7:00～20:00。御朱印の一部は境内スタジオへ。",
+        "source": {
+          "url": "https://www.niigatahakusanjinja.or.jp/hatsumoude/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "ご祈祷",
+        "value": "12/31 9:00～1/1 17:00、1/2・3 9:00～17:00。",
+        "source": {
+          "url": "https://www.niigatahakusanjinja.or.jp/hatsumoude/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "お焚き上げ",
+        "value": "12/31 9:00～1/1 20:00、1/2～5・9～11・15は9:00～15:00。受入対象・天候による変更は公式参照。",
+        "source": {
+          "url": "https://www.niigatahakusanjinja.or.jp/hatsumoude/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通・駐車場",
+        "value": "12/31～1/5境内駐車不可（一部例外あり）。周辺有料駐車場。市役所前バス停徒歩3分。12/31 23:00～1/1 2:00頃は正面参道のみ入場可。",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "人出（2024年度）",
+        "value": "二年参り約35,000人、三が日（1/1～3）約160,000人。施設管理者発表の概数、現在の混雑ではない。",
+        "source": {
+          "url": "https://www.pref.niigata.lg.jp/uploaded/attachment/487261.pdf",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.niigatahakusanjinja.or.jp/hatsumoude/",
+        "checked": "2026-12-31",
+        "title": "白山神社の初詣 令和9年"
+      },
+      {
+        "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+        "checked": "2026-12-31",
+        "title": "新潟市公式観光ガイド 2026–2027年末年始"
+      }
+    ]
+  },
+  {
+    "id": "niigata-gokoku",
+    "name": "新潟縣護國神社",
+    "municipality": "新潟市",
+    "address": "新潟市中央区西船見町5932-300",
+    "lat": 37.921904,
+    "lon": 139.028914,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_9967.html",
+      "checked": "2026-12-31"
+    },
+    "phone": "025-229-4345",
+    "officialUrl": "https://www.niigata-gokoku.or.jp/newyear/index.php",
+    "worship": [
+      {
+        "start": "2026-12-31T00:00:00+09:00",
+        "end": "2027-01-04T00:00:00+09:00",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        },
+        "label": "24時間参拝可（掲載期間内・終了時刻ではない）",
+        "allDay": true
+      }
+    ],
+    "details": [
+      {
+        "label": "参拝",
+        "value": "終日参拝可（2026–2027年末年始案内）",
+        "source": {
+          "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "授与所",
+        "value": "12/31 9:00～1/1 19:00、1/2・3 9:00～18:00、1/4～7 9:00～17:00。",
+        "source": {
+          "url": "https://www.niigata-gokoku.or.jp/newyear/index.php",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "催し",
+        "value": "12/31 23:30～年越神輿渡御、心鼓夢の奉納演奏23:30～1/1 0:20。",
+        "source": {
+          "url": "https://www.niigata-gokoku.or.jp/newyear/event.php",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "お焚き上げ",
+        "value": "12/31 19:00～1/3 17:00の期間に受入、時間帯の詳細は公式案内へ。対象は神札・御守・正月飾り等。",
+        "source": {
+          "url": "https://www.niigata-gokoku.or.jp/newyear/event.php",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "例年混雑する時間帯",
+        "value": "12/31 23:30～1/1 2:00頃、元日11:00～17:00頃。リアルタイム予測ではない。",
+        "source": {
+          "url": "https://www.niigata-gokoku.or.jp/newyear/index.php",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "駐車場・アクセス",
+        "value": "周辺無料駐車場利用、路上駐車不可。白山駅から徒歩22分、護国神社前バス停から徒歩3分。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_9967.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "駐車場混雑公式リンク",
+        "value": "神社の令和9年初詣駐車場混雑状況サイト（このアプリでは自動取得しません）。",
+        "source": {
+          "url": "https://www.g-tokiwa.jp/sp/map/index.php",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "人出（2024年度）",
+        "value": "二年参り約5,100人、三が日約103,500人。施設管理者発表の概数、現在の混雑ではない。",
+        "source": {
+          "url": "https://www.pref.niigata.lg.jp/uploaded/attachment/487261.pdf",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.nvcb.or.jp/feature/newyearholidays_odekake",
+        "checked": "2026-12-31",
+        "title": "新潟市公式観光ガイド 2026–2027"
+      },
+      {
+        "url": "https://www.niigata-gokoku.or.jp/newyear/index.php",
+        "checked": "2026-12-31",
+        "title": "護國神社 令和9年初詣"
+      }
+    ]
+  },
+  {
+    "id": "yahiko-jinja",
+    "name": "越後一宮 彌彦神社",
+    "municipality": "弥彦村",
+    "address": "西蒲原郡弥彦村弥彦2887-2",
+    "lat": 37.70669908,
+    "lon": 138.8260028,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_7476.html",
+      "checked": "2026-12-31"
+    },
+    "phone": "0256-94-2001",
+    "officialUrl": "https://www.yahiko-jinjya.or.jp/",
+    "details": [
+      {
+        "label": "今年の参拝時間",
+        "value": "1/1 0時の歳旦祭は公式社報に記載。境内一般参拝の開閉時刻は未確認。",
+        "source": {
+          "url": "https://www.yahiko-jinjya.or.jp/userfiles/news/file_22b4be67d5ac9580bc826eb6fb7effd0.pdf",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "令和9年正月・授与所",
+        "value": "神札・御守の授与は毎日8:30～17:30。御朱印は1月中書き置き。祈祷は8:30～16:00。",
+        "source": {
+          "url": "https://www.yahiko-jinjya.or.jp/userfiles/news/file_22b4be67d5ac9580bc826eb6fb7effd0.pdf",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "お焚き上げ",
+        "value": "1/15まで浄火、天候による中止あり。",
+        "source": {
+          "url": "https://www.yahiko-jinjya.or.jp/userfiles/news/file_22b4be67d5ac9580bc826eb6fb7effd0.pdf",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "混雑時間帯",
+        "value": "社報では1月の土日・祝日は10:00～14:00頃混み合うと案内。",
+        "source": {
+          "url": "https://www.yahiko-jinjya.or.jp/userfiles/news/file_22b4be67d5ac9580bc826eb6fb7effd0.pdf",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通規制",
+        "value": "12/31～1/3周辺道路は交通規制。",
+        "source": {
+          "url": "https://www.e-yahiko.com/2026-27nenmatunensi-koutukisei/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通・駐車場",
+        "value": "参拝者用の無料駐車場あり。JR弥彦駅が最寄。",
+        "source": {
+          "url": "https://www.yahiko-jinjya.or.jp/access/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "人出（2024年度）",
+        "value": "二年参り約13,500人、三が日約170,500人。施設管理者発表の概数、現在の混雑ではない。",
+        "source": {
+          "url": "https://www.pref.niigata.lg.jp/uploaded/attachment/487261.pdf",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.yahiko-jinjya.or.jp/userfiles/news/file_22b4be67d5ac9580bc826eb6fb7effd0.pdf",
+        "checked": "2026-12-31",
+        "title": "彌彦神社 社報326号 令和9年1月1日号（12/25公開）"
+      },
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_7476.html",
+        "checked": "2026-12-31",
+        "title": "にいがた観光ナビ 彌彦神社"
+      }
+    ]
+  },
+  {
+    "id": "niigata-hayadori-isurugi",
+    "name": "早通石動神社",
+    "municipality": "新潟市",
+    "address": "新潟市北区早通4番地",
+    "officialUrl": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15101",
+    "details": [
+      {
+        "label": "二年参り・授与時間",
+        "value": "2026-2027年の公式時刻は未確認。神社庁名簿で所在地を確認。",
+        "source": {
+          "url": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15101",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15101",
+        "checked": "2026-12-31",
+        "title": "新潟県神社庁 新潟市北区"
+      }
+    ]
+  },
+  {
+    "id": "kamo-aomi",
+    "name": "青海神社",
+    "municipality": "加茂市",
+    "address": "加茂市加茂229",
+    "lat": 37.657137612091816,
+    "lon": 139.05371502698358,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_5706.html",
+      "checked": "2026-12-31"
+    },
+    "phone": "0256-52-0671",
+    "officialUrl": "https://www.aomi-jinjya.or.jp/cn1/2026-12-18-3.html",
+    "worship": [
+      {
+        "start": "2026-12-31T00:00:00+09:00",
+        "end": "2027-01-04T00:00:00+09:00",
+        "source": {
+          "url": "https://www.aomi-jinjya.or.jp/cn1/2026-12-18-3.html",
+          "checked": "2026-12-31"
+        },
+        "label": "終日参拝可（掲載期間内・終了時刻ではない）",
+        "allDay": true
+      }
+    ],
+    "details": [
+      {
+        "label": "授与所",
+        "value": "通常8:00～18:00、12/31は翌1:00頃まで。正月三が日の御朱印は別会場（日本料理きふね、1/1・2 10:00～17:00、1/3 10:00～16:00）。",
+        "source": {
+          "url": "https://www.aomi-jinjya.or.jp/cn1/2026-12-18-3.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "祈祷",
+        "value": "1/1～4 9:00～16:00予約不要、受付順。",
+        "source": {
+          "url": "https://www.aomi-jinjya.or.jp/cn1/2026-12-18-3.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "お焚き上げ",
+        "value": "12/31 20:00頃より1/3まで。以降は社務所で古札を受入。",
+        "source": {
+          "url": "https://www.aomi-jinjya.or.jp/cn1/2026-12-18-3.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通・駐車場",
+        "value": "JR加茂駅徒歩5分、加茂山公園駐車場50台（通常案内）。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_5706.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.aomi-jinjya.or.jp/cn1/2026-12-18-3.html",
+        "checked": "2026-12-31",
+        "title": "青海神社 令和9年初詣（12/18）"
+      },
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_5706.html",
+        "checked": "2026-12-31",
+        "title": "にいがた観光ナビ 青海神社"
+      }
+    ]
+  },
+  {
+    "id": "tsubame-kokujouji",
+    "name": "国上寺",
+    "municipality": "燕市",
+    "address": "燕市国上1407",
+    "lat": 37.665712,
+    "lon": 138.812039,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_9941.html",
+      "checked": "2026-12-31"
+    },
+    "phone": "0256-97-3758",
+    "officialUrl": "https://kokujouji.com/schedule/",
+    "details": [
+      {
+        "label": "初詣（例年案内）",
+        "value": "毎年1/1～7に初詣を案内。2026-2027の参拝・授与時間は未確認。",
+        "source": {
+          "url": "https://kokujouji.com/schedule/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通・駐車場",
+        "value": "分水駅から車で15分、普通車駐車場あり。大型車はビジターセンター駐車場（通常案内）。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/location/site/detail_41115.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_9941.html",
+        "checked": "2026-12-31",
+        "title": "にいがた観光ナビ 国上寺"
+      }
+    ]
+  },
+  {
+    "id": "sanjo-shinmeigu",
+    "name": "一ノ木戸神明宮",
+    "municipality": "三条市",
+    "address": "三条市神明町",
+    "lat": 37.632009,
+    "lon": 138.961,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_10066.html",
+      "checked": "2026-12-31"
+    },
+    "phone": "0256-33-1424",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_10066.html",
+    "details": [
+      {
+        "label": "例年の催し",
+        "value": "12/30～1/3境内灯籠のライトアップを案内。今年の点灯・参拝時間は未確認。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_10066.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通・駐車場",
+        "value": "JR北三条駅徒歩10分、近隣有料駐車場を利用（通常案内）。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_10066.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_10066.html",
+        "checked": "2026-12-31",
+        "title": "にいがた観光ナビ 神明宮"
+      }
+    ]
+  },
+  {
+    "id": "sanjo-hachimangu",
+    "name": "三条八幡宮",
+    "municipality": "三条市",
+    "address": "三条市八幡町12-18",
+    "lat": 37.63263334,
+    "lon": 138.9509252,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_5727.html",
+      "checked": "2026-12-31"
+    },
+    "phone": "0256-33-1278",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_5727.html",
+    "details": [
+      {
+        "label": "交通・駐車場",
+        "value": "北三条駅から徒歩10分、普通車10台（通常案内）。今年の二年参り・授与時間は未確認。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_5727.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_5727.html",
+        "checked": "2026-12-31",
+        "title": "にいがた観光ナビ 三条八幡宮"
+      }
+    ]
+  },
+  {
+    "id": "tagami-hanyuda",
+    "name": "土生田神社",
+    "municipality": "田上町",
+    "address": "南蒲原郡田上町大字羽生田乙629",
+    "phone": "0256-46-0137",
+    "officialUrl": "https://www.hanyuda.or.jp/",
+    "details": [
+      {
+        "label": "例年の祭事",
+        "value": "公式年中行事：12/31除夜祭・大祓、1/1歳旦祭・出初め式。今年の開閉時刻・授与時間・祭事時刻は未確認。",
+        "source": {
+          "url": "https://www.hanyuda.or.jp/event/index.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hanyuda.or.jp/overview/index.html",
+        "checked": "2026-12-31",
+        "title": "土生田神社 概要"
+      },
+      {
+        "url": "https://www.hanyuda.or.jp/event/index.html",
+        "checked": "2026-12-31",
+        "title": "土生田神社 年中行事"
+      }
+    ]
+  },
+  {
+    "id": "nagaoka-houtoku",
+    "name": "宝徳山稲荷大社",
+    "municipality": "長岡市",
+    "address": "長岡市飯塚870",
+    "officialUrl": "https://www.houtoku.or.jp/event/ninen/",
+    "lat": 37.38544426,
+    "lon": 138.7590874,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_5891.html",
+      "checked": "2026-12-31",
+      "note": "観光協会のGeoCoordinates。施設代表点。"
+    },
+    "phone": "0258-92-3341",
+    "details": [
+      {
+        "label": "今年の二年参り",
+        "value": "12/31 23:00除夜祭、1/1 0:00歳旦祭。両方への参列が二年参り。終了時刻未公表。",
+        "source": {
+          "url": "https://www.houtoku.or.jp/event/ninen/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "祈願受付",
+        "value": "1/1〜3 8:00受付開始、祈願9:00〜17:00毎時。各回10分前締切。",
+        "source": {
+          "url": "https://www.houtoku.or.jp/event/ninen/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "交通規制",
+        "value": "12/31〜1/3一方通行規制あり。公式地図を確認。",
+        "source": {
+          "url": "https://www.houtoku.or.jp/event/ninen/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "アクセス",
+        "value": "越後岩塚駅徒歩10分、駐車場あり。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_5891.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "例年初詣人出",
+        "value": "約3万5千人（観光案内の例年値・対象年未記載）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_5891.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houtoku.or.jp/event/ninen/",
+        "checked": "2026-12-31",
+        "title": "神社公式 令和8〜9年 正月"
+      },
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_5891.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会"
+      }
+    ]
+  },
+  {
+    "id": "nagaoka-aoshi",
+    "name": "蒼柴神社",
+    "municipality": "長岡市",
+    "address": "長岡市悠久町707",
+    "officialUrl": "https://www.aoshijinja.or.jp/",
+    "lat": 37.43243368,
+    "lon": 138.8824812,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_5884.html",
+      "checked": "2026-12-31",
+      "note": "観光協会のGeoCoordinates。施設代表点。"
+    },
+    "phone": "0258-33-1769",
+    "details": [
+      {
+        "label": "今年の祈願受付",
+        "value": "年内受付は12/27 16:00終了、令和9年1/1 9:00再開。参拝時間は未確認。",
+        "source": {
+          "url": "https://www.aoshijinja.or.jp/2026/12/27/%E5%B9%B4%E5%86%85%E5%BE%A1%E7%A5%88%E7%A5%B7%E3%81%AB%E9%96%A2%E3%81%97%E3%81%BE%E3%81%97%E3%81%A6/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "アクセス",
+        "value": "長岡駅東口から悠久山線バス、悠久山停留所徒歩7分",
+        "source": {
+          "url": "https://www.aoshijinja.or.jp/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.aoshijinja.or.jp/",
+        "checked": "2026-12-31",
+        "title": "神社公式"
+      },
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_5884.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会"
+      }
+    ]
+  },
+  {
+    "id": "nagaoka-jonai-inari",
+    "name": "城内稲荷神社",
+    "municipality": "長岡市",
+    "address": "長岡市大手通1丁目（アオーレ長岡脇）",
+    "officialUrl": "https://nagaoka-navi.or.jp/blog/9",
+    "details": [
+      {
+        "label": "今年の参拝・催し",
+        "value": "主催者案内未確認。甘酒等の時間は掲載しない。",
+        "source": {
+          "url": "https://ao-re.jp/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "位置",
+        "value": "長岡城跡、アオーレ長岡脇。長岡駅近く。",
+        "source": {
+          "url": "https://nagaoka-navi.or.jp/blog/9",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://nagaoka-navi.or.jp/blog/9",
+        "checked": "2026-12-31",
+        "title": "長岡観光ナビ 城内稲荷神社紹介"
+      }
+    ]
+  },
+  {
+    "id": "nagaoka-hiragata",
+    "name": "平潟神社",
+    "municipality": "長岡市",
+    "address": "長岡市表町1-6-1",
+    "officialUrl": "https://www.hiragatajinja-nagaoka.com/",
+    "lat": 37.44696307,
+    "lon": 138.8455763,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_5890.html",
+      "checked": "2026-12-31",
+      "note": "観光協会のGeoCoordinates。施設代表点。"
+    },
+    "phone": "0258-32-1032",
+    "details": [
+      {
+        "label": "公式の年間行事案内",
+        "value": "二年詣りは社頭終日自由参拝と案内。年度別の変更有無は要確認。",
+        "source": {
+          "url": "https://www.hiragatajinja-nagaoka.com/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "アクセス",
+        "value": "長岡駅徒歩10分、普通車駐車場あり",
+        "source": {
+          "url": "https://www.hiragatajinja-nagaoka.com/",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hiragatajinja-nagaoka.com/",
+        "checked": "2026-12-31",
+        "title": "神社公式"
+      },
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_5890.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会"
+      }
+    ]
+  },
+  {
+    "id": "ojiya-asahara",
+    "name": "浅原神社",
+    "municipality": "小千谷市",
+    "address": "小千谷市片貝町6548",
+    "officialUrl": "https://www.city.ojiya.niigata.jp/soshiki/shobo/hanabi-utiage.html",
+    "lat": 37.369801,
+    "lon": 138.774536,
+    "locationSource": {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%B0%8F%E5%8D%83%E8%B0%B7%E5%B8%82%E7%89%87%E8%B2%9D%E7%94%BA6548",
+      "checked": "2026-12-31",
+      "note": "国土地理院住所検索が返す一致地番の代表点。入口ではない。",
+      "title": "国土地理院の住所検索（一致住所の代表位置・入口ではない）"
+    },
+    "details": [
+      {
+        "label": "今年の二年詣り奉納花火",
+        "value": "12/31 23:00〜1/1 1:00（市の煙火許可・届出情報。天候等で変更・中止あり）。花火時間で、参拝・授与所時間ではない。",
+        "source": {
+          "url": "https://www.city.ojiya.niigata.jp/soshiki/shobo/hanabi-utiage.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15208&keyword=&num=10&page=1",
+        "checked": "2026-12-31",
+        "title": "新潟県神社庁 鎮座地"
+      },
+      {
+        "url": "https://www.city.ojiya.niigata.jp/soshiki/shobo/hanabi-utiage.html",
+        "checked": "2026-12-31",
+        "title": "小千谷市 2026年12月10日更新"
+      }
+    ]
+  },
+  {
+    "id": "ojiya-isurugi",
+    "name": "石動神社",
+    "municipality": "小千谷市",
+    "address": "小千谷市大字ひ生乙1380-2",
+    "officialUrl": "https://isurugijinja.jp/",
+    "phone": "0258-82-6445",
+    "details": [
+      {
+        "label": "公式掲載の行事案内",
+        "value": "12/31 22:00〜翌1:00、1/1〜3 8:00〜17:00、甘酒・お菓子等は数量限定。公式サイト現行案内だが対象年の明記がなく当年確定時間には含めない。",
+        "source": {
+          "url": "https://isurugijinja.jp/",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://isurugijinja.jp/",
+        "checked": "2026-12-31",
+        "title": "神社公式トップ 行事案内"
+      }
+    ]
+  },
+  {
+    "id": "kashiwazaki-banjindo",
+    "name": "番神堂",
+    "municipality": "柏崎市",
+    "address": "柏崎市番神2-10-42",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_6030.html",
+    "lat": 37.36462791,
+    "lon": 138.52885,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_6030.html",
+      "checked": "2026-12-31",
+      "note": "観光協会のGeoCoordinates。施設代表点。"
+    },
+    "phone": "0257-22-2395",
+    "details": [
+      {
+        "label": "交通・駐車場",
+        "value": "柏崎駅からバスで番神堂入口下車、徒歩3分。普通車18台。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_6030.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "例年初詣人出",
+        "value": "約1万人（対象年未記載）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_6030.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_6030.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会"
+      }
+    ]
+  },
+  {
+    "id": "mitsuke-niigata-jinja",
+    "name": "新潟神社",
+    "municipality": "見附市",
+    "address": "見附市新潟町282",
+    "officialUrl": "https://mitsuke.net/cat-seeing/7831",
+    "details": [
+      {
+        "label": "案内",
+        "value": "公式資料で神社所在地を確認。当年の初詣・夜間参拝日程は未確認。",
+        "source": {
+          "url": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15211&keyword=&num=100",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://mitsuke.net/cat-seeing/7831",
+        "checked": "2026-12-31",
+        "title": "見附市観光情報 寺社仏閣"
+      },
+      {
+        "url": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15211&keyword=&num=100",
+        "checked": "2026-12-31",
+        "title": "神社庁"
+      }
+    ]
+  },
+  {
+    "id": "izumozaki-iwai",
+    "name": "石井神社",
+    "municipality": "出雲崎町",
+    "address": "出雲崎町石井町583",
+    "officialUrl": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15405",
+    "details": [
+      {
+        "label": "案内",
+        "value": "公式資料で神社所在地を確認。当年の初詣・夜間参拝日程は未確認。",
+        "source": {
+          "url": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15405",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15405",
+        "checked": "2026-12-31",
+        "title": "新潟県神社庁 鎮座地"
+      }
+    ]
+  },
+  {
+    "id": "kariwa-akada",
+    "name": "赤田神社",
+    "municipality": "刈羽村",
+    "address": "刈羽村赤田北方561",
+    "officialUrl": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15504",
+    "details": [
+      {
+        "label": "案内",
+        "value": "神社所在地確認済み。村文化財の外周彫刻。当年初詣・夜間参拝日程は未確認。",
+        "source": {
+          "url": "https://www.vill.kariwa.niigata.jp/www/gov/ijin.jsp",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15504",
+        "checked": "2026-12-31",
+        "title": "新潟県神社庁 鎮座地"
+      }
+    ]
+  },
+  {
+    "id": "uonuma-aoshima",
+    "name": "青島教育神社",
+    "municipality": "魚沼市",
+    "address": "魚沼市青島",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_8328.html",
+    "lat": 37.233882,
+    "lon": 138.944778,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_8328.html",
+      "checked": "2026-12-31",
+      "note": "観光協会のGeoCoordinates。施設代表点。"
+    },
+    "phone": "025-792-2456",
+    "details": [
+      {
+        "label": "アクセス・冬の注意",
+        "value": "小出駅徒歩15分、駐車場なし。冬は長靴を推奨。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_8328.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_8328.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会"
+      }
+    ]
+  },
+  {
+    "id": "minamiuonuma-hakkai",
+    "name": "八海神社",
+    "municipality": "南魚沼市",
+    "address": "南魚沼市山口494",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_12425.html",
+    "lat": 37.101089,
+    "lon": 138.974469,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_12425.html",
+      "checked": "2026-12-31",
+      "note": "観光協会のGeoCoordinates。施設代表点。"
+    },
+    "phone": "025-775-2693",
+    "details": [
+      {
+        "label": "例年の二年参り",
+        "value": "観光協会は大晦日のお焚き上げと年越し参拝を紹介。今年の具体的時間未確認。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_12425.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "アクセス",
+        "value": "六日町駅から山口行バス終点下車徒歩10分。普通車駐車場あり。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_12425.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_12425.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会"
+      }
+    ]
+  },
+  {
+    "id": "yuzawa-uonuma",
+    "name": "魚沼神社",
+    "municipality": "湯沢町",
+    "address": "湯沢町神立487",
+    "officialUrl": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15461",
+    "lat": 36.932884,
+    "lon": 138.820068,
+    "locationSource": {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E9%83%A1%E6%B9%AF%E6%B2%A2%E7%94%BA%E5%A4%A7%E5%AD%97%E7%A5%9E%E7%AB%8B487%E7%95%AA%E5%9C%B0",
+      "checked": "2026-12-31",
+      "note": "国土地理院住所検索が返す一致地番の代表点。入口ではない。",
+      "title": "国土地理院の住所検索（一致住所の代表位置・入口ではない）"
+    },
+    "details": [
+      {
+        "label": "案内",
+        "value": "鎮座地確認済み。当年の初詣・夜間参拝日程は未確認。",
+        "source": {
+          "url": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15461",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15461",
+        "checked": "2026-12-31",
+        "title": "新潟県神社庁 鎮座地"
+      }
+    ]
+  },
+  {
+    "id": "mitsuke-tentokuji",
+    "name": "天徳寺稲荷堂",
+    "municipality": "見附市",
+    "address": "見附市新潟町386（天徳寺内）",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_7495.html",
+    "lat": 37.54283788,
+    "lon": 138.9262342,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_7495.html",
+      "checked": "2026-12-31",
+      "note": "観光協会のGeoCoordinates。施設代表点。"
+    },
+    "details": [
+      {
+        "label": "アクセス",
+        "value": "見附駅から車で10分。普通車駐車場あり。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_7495.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_7495.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会"
+      }
+    ]
+  },
+  {
+    "id": "nagaoka-koryu",
+    "name": "高龍神社",
+    "municipality": "長岡市",
+    "address": "長岡市蓬平町1590-4",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_5888.html",
+    "lat": 37.3691114,
+    "lon": 138.8964186,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_5888.html",
+      "checked": "2026-12-31",
+      "note": "観光協会のGeoCoordinates。施設代表点。"
+    },
+    "details": [
+      {
+        "label": "通常参拝について",
+        "value": "県観光協会案内では参拝は随時可能。年末年始の変更は未確認。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_5888.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "駐車場",
+        "value": "普通車駐車場あり。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_5888.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_5888.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会"
+      }
+    ]
+  },
+  {
+    "id": "minamiuonuma-son-winter",
+    "name": "八海山尊神社（冬季社務所）",
+    "municipality": "南魚沼市",
+    "address": "南魚沼市大崎3746",
+    "officialUrl": "https://hakkaisan-sonjinja.jp/",
+    "lat": 37.120533,
+    "lon": 138.950394,
+    "locationSource": {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82%E5%A4%A7%E5%B4%8E3746",
+      "checked": "2026-12-31",
+      "note": "国土地理院住所検索が返す一致地番の代表点。入口ではない。",
+      "title": "国土地理院の住所検索（一致住所の代表位置・入口ではない）"
+    },
+    "phone": "025-779-2010",
+    "details": [
+      {
+        "label": "冬季参拝のご注意",
+        "value": "12/3をもって里宮での平常奉務を休止。12/4〜4/19は村内の社務所で神事・祈祷・授与を行う。正月特別時間は要確認。",
+        "source": {
+          "url": "https://hakkaisan-sonjinja.jp/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "例年初詣人出",
+        "value": "約2万人（対象年未記載・神社全体の例年値であり社務所の人数ではない）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_6136.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://hakkaisan-sonjinja.jp/",
+        "checked": "2026-12-31",
+        "title": "神社公式 冬季案内"
+      },
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_6136.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会"
+      }
+    ]
+  },
+  {
+    "id": "minamiuonuma-sakamoto-office",
+    "name": "八海山坂本神社（元旦祭会場・社務所）",
+    "municipality": "南魚沼市",
+    "address": "南魚沼市大倉95",
+    "officialUrl": "https://sakamotoshrinehakkaisan.localinfo.jp/",
+    "lat": 37.144302,
+    "lon": 138.987137,
+    "locationSource": {
+      "url": "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82%E5%A4%A7%E5%80%8995",
+      "checked": "2026-12-31",
+      "note": "国土地理院住所検索が返す一致地番の代表点。入口ではない。",
+      "title": "国土地理院の住所検索（一致住所の代表位置・入口ではない）"
+    },
+    "phone": "025-779-3535",
+    "details": [
+      {
+        "label": "今年の元旦祭",
+        "value": "令和9年1/1 0:00から。積雪・交通安全のため神社ではなく社務所で開催。終了時刻未公表。",
+        "source": {
+          "url": "https://hotokami.jp/area/niigata/Hksty/Hkstytm/Dkrzz/162510/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "駐車場",
+        "value": "社務所に駐車場あり。",
+        "source": {
+          "url": "https://hotokami.jp/area/niigata/Hksty/Hkstytm/Dkrzz/162510/",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://hotokami.jp/area/niigata/Hksty/Hkstytm/Dkrzz/162510/",
+        "checked": "2026-12-31",
+        "title": "神社公式アカウント 2026-12-27告知"
+      },
+      {
+        "url": "https://sakamotoshrinehakkaisan.localinfo.jp/",
+        "checked": "2026-12-31",
+        "title": "神社公式"
+      }
+    ]
+  },
+  {
+    "id": "nagaoka-kinpu",
+    "name": "金峯神社",
+    "municipality": "長岡市",
+    "address": "長岡市西蔵王2-6-19",
+    "lat": 37.465866,
+    "lon": 138.85067,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_5886.html",
+      "checked": "2026-12-31",
+      "note": "県観光協会のGeoCoordinates。施設代表点。"
+    },
+    "phone": "0258-32-2337",
+    "officialUrl": "http://www.kinpu.jp/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%83%BB%E5%88%9D%E8%A9%A3%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85",
+    "details": [
+      {
+        "label": "今年の二年参り・祭礼",
+        "value": "12/31 15:00大祓、15:30お焚き上げ、23:00歳末祭。1/1 0:00歳旦祭。終了時刻は未公表。",
+        "source": {
+          "url": "http://www.kinpu.jp/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%83%BB%E5%88%9D%E8%A9%A3%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "授与品・催し",
+        "value": "12/26〜1/3 授与所で授与品、社務所で御朱印・おみくじ。甘酒12/27〜1/3（なくなり次第終了）。",
+        "source": {
+          "url": "http://www.kinpu.jp/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%83%BB%E5%88%9D%E8%A9%A3%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "祈願",
+        "value": "1/1〜3の特別祈願は予約不要、1/4以降は事前予約。",
+        "source": {
+          "url": "http://www.kinpu.jp/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%83%BB%E5%88%9D%E8%A9%A3%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "混雑・駐車場",
+        "value": "公式は12/31夜と1/1〜3の混雑を予想。誘導員に従い公式掲載の臨時駐車場を利用。",
+        "source": {
+          "url": "http://www.kinpu.jp/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%83%BB%E5%88%9D%E8%A9%A3%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "アクセス",
+        "value": "北長岡駅徒歩15分、長岡駅から蔵王バス停下車徒歩3分。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_5886.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "例年初詣人出",
+        "value": "約1万5千人（対象年未記載）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_5886.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "http://www.kinpu.jp/%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%83%BB%E5%88%9D%E8%A9%A3%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85",
+        "checked": "2026-12-31",
+        "title": "神社公式 令和9年初詣案内（2026-12-14更新）"
+      },
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_5886.html",
+        "checked": "2026-12-31",
+        "title": "県観光協会"
+      }
+    ]
+  },
+  {
+    "id": "joetsu-sakaki",
+    "name": "榊神社",
+    "municipality": "上越市",
+    "address": "上越市大手町4-12",
+    "officialUrl": "https://sakaki-jinja.com/topics/26596/",
+    "phone": "025-523-5276",
+    "lat": 37.10802434443168,
+    "lon": 138.24932970795192,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_8440.html",
+      "checked": "2026-12-31"
+    },
+    "details": [
+      {
+        "label": "新年祈祷（予約）",
+        "value": "2027年1月2日から9:00〜16:00。1/15は午後のみ受付。電話予約推奨。参拝時間・授与所時間は別で未確認。",
+        "source": {
+          "url": "https://sakaki-jinja.com/topics/26596/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "例年の参拝者数",
+        "value": "約6,000人（対象年・集計期間の記載なし）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_8440.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "通常の交通・駐車場",
+        "value": "高田駅徒歩約15分。普通車10台。年末年始の運用は未確認。",
+        "source": {
+          "url": "https://sakaki-jinja.com/",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_8440.html",
+        "checked": "2026-12-31",
+        "title": "にいがた観光ナビ 榊神社"
+      },
+      {
+        "url": "https://sakaki-jinja.com/",
+        "checked": "2026-12-31",
+        "title": "榊神社公式"
+      },
+      {
+        "url": "https://sakaki-jinja.com/topics/26596/",
+        "checked": "2026-12-31",
+        "title": "榊神社 令和九年初詣のご案内（2026/12/24）"
+      }
+    ]
+  },
+  {
+    "id": "joetsu-yasaka",
+    "name": "直江津八坂神社",
+    "municipality": "上越市",
+    "address": "上越市西本町4丁目2-25",
+    "officialUrl": "https://yasaka-naoetsu.com/20261223-02/",
+    "phone": "025-543-2895",
+    "details": [
+      {
+        "label": "今年の案内",
+        "value": "12/23発表。御守・御札・破魔矢などを用意。参拝時間・授与所時間は未確認。",
+        "source": {
+          "url": "https://yasaka-naoetsu.com/20261223-02/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "駐車場",
+        "value": "周辺の有料駐車場を利用。",
+        "source": {
+          "url": "https://yasaka-naoetsu.com/20261223-02/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "古札等",
+        "value": "境内の納所で旧年の御札・しめ縄・破魔矢等を預かる。人形・陶器・金属・石・鏡等は不可。",
+        "source": {
+          "url": "https://yasaka-naoetsu.com/20261223-01/",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://yasaka-naoetsu.com/20261223-02/",
+        "checked": "2026-12-31",
+        "title": "八坂神社 二年参り・初詣のご案内"
+      }
+    ]
+  },
+  {
+    "id": "joetsu-kasugayama",
+    "name": "春日山神社",
+    "municipality": "上越市",
+    "address": "上越市大豆1743",
+    "officialUrl": "https://www.kasugayama-kasuga-jinja.com/",
+    "phone": "025-525-2010",
+    "lat": 37.14739584375959,
+    "lon": 138.20894207041283,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_8438.html",
+      "checked": "2026-12-31"
+    },
+    "details": [
+      {
+        "label": "例年の参拝者数",
+        "value": "約7,000人（対象年・集計期間の記載なし）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_8438.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "通常の交通・駐車場",
+        "value": "春日山駅徒歩40分、駐車場約30台。年末年始の交通規制・駐車場は公式へ要確認。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_8438.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_8438.html",
+        "checked": "2026-12-31",
+        "title": "にいがた観光ナビ 春日山神社"
+      }
+    ]
+  },
+  {
+    "id": "joetsu-sugawara",
+    "name": "菅原神社",
+    "municipality": "上越市",
+    "address": "上越市清里区菅原108",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_8432.html",
+    "phone": "025-528-7075",
+    "lat": 37.074097,
+    "lon": 138.326862,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_8432.html",
+      "checked": "2026-12-31"
+    },
+    "details": [
+      {
+        "label": "例年の参拝者数",
+        "value": "約3,000人（対象年・集計期間の記載なし）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_8432.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "通常の交通・駐車場",
+        "value": "高田駅車20分、普通車10台無料。年末年始の運用は未確認。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_8432.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_8432.html",
+        "checked": "2026-12-31",
+        "title": "にいがた観光ナビ 菅原神社"
+      }
+    ]
+  },
+  {
+    "id": "myoko-reizan",
+    "name": "霊山神社",
+    "municipality": "妙高市",
+    "address": "妙高市大字両善寺619",
+    "officialUrl": "https://reizanjinjya.jimdofree.com/",
+    "details": [
+      {
+        "label": "過去の二年参り",
+        "value": "2026年1月1日の二年参り実施を氏子だよりが掲載。当年の時間未確認。",
+        "source": {
+          "url": "https://reizanjinjya.jimdofree.com/",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=&keyword=&num=10&page=454",
+        "checked": "2026-12-31",
+        "title": "新潟県神社庁 鎮座地"
+      },
+      {
+        "url": "https://reizanjinjya.jimdofree.com/",
+        "checked": "2026-12-31",
+        "title": "霊山神社氏子だより"
+      }
+    ]
+  },
+  {
+    "id": "myoko-sekiyama",
+    "name": "関山神社",
+    "municipality": "妙高市",
+    "address": "妙高市関山4804",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_44450.html",
+    "phone": "0255-82-2464",
+    "lat": 36.9334254,
+    "lon": 138.2133414,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_44450.html",
+      "checked": "2026-12-31"
+    },
+    "details": [
+      {
+        "label": "通常の交通・駐車場",
+        "value": "関山駅からバス約5分または徒歩約15分。普通車駐車場あり。年末年始は未確認。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_44450.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "初詣情報",
+        "value": "休暇村妙高の2018年の観光案内で初詣先として紹介。当年の時間未確認。",
+        "source": {
+          "url": "https://www.qkamura.or.jp/myoukou/blog/detail/?id=18617",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_44450.html",
+        "checked": "2026-12-31",
+        "title": "にいがた観光ナビ 関山神社"
+      }
+    ]
+  },
+  {
+    "id": "itoigawa-nou-hakusan",
+    "name": "能生白山神社",
+    "municipality": "糸魚川市",
+    "address": "糸魚川市大字能生7239",
+    "officialUrl": "https://www.nou-hakusanjinja.jp/",
+    "phone": "025-566-3465",
+    "lat": 37.107084,
+    "lon": 137.994399,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_15505.html",
+      "checked": "2026-12-31"
+    },
+    "details": [
+      {
+        "label": "通常の交通・駐車場",
+        "value": "能生ICから車5分・普通車駐車場あり。年末年始は要確認。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_15505.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "通常の交通",
+        "value": "能生駅から徒歩約22分。",
+        "source": {
+          "url": "https://www.nou-hakusanjinja.jp/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "初詣",
+        "value": "県観光協会の初詣特集掲載。当年の時間未確認。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/pickup/hatsumode/",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_15505.html",
+        "checked": "2026-12-31",
+        "title": "にいがた観光ナビ 能生白山神社"
+      },
+      {
+        "url": "https://www.nou-hakusanjinja.jp/",
+        "checked": "2026-12-31",
+        "title": "能生白山神社公式"
+      }
+    ]
+  },
+  {
+    "id": "tokamachi-suwa",
+    "name": "十日町諏訪神社",
+    "municipality": "十日町市",
+    "address": "十日町市宮下町東205",
+    "officialUrl": "https://t-suwajinja.jp/",
+    "phone": "025-757-5102",
+    "lat": 37.1302571,
+    "lon": 138.7625802,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_13439.html",
+      "checked": "2026-12-31"
+    },
+    "details": [
+      {
+        "label": "年中行事",
+        "value": "公式の年間行事は12/31大祓い、元旦早朝の歳旦祭。当年の具体的な参拝時間は未確認。",
+        "source": {
+          "url": "https://t-suwajinja.jp/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "通常の交通",
+        "value": "十日町駅徒歩約15分。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_13439.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://t-suwajinja.jp/",
+        "checked": "2026-12-31",
+        "title": "十日町諏訪神社 公式"
+      },
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_13439.html",
+        "checked": "2026-12-31",
+        "title": "にいがた観光ナビ 諏訪神社"
+      }
+    ]
+  },
+  {
+    "id": "tsunan-akasawa-hachiman",
+    "name": "赤沢八幡社（赤沢八幡宮）",
+    "municipality": "津南町",
+    "address": "中魚沼郡津南町大字赤沢3142",
+    "officialUrl": "https://www.town.tsunan.niigata.jp/site/kanko/akasawakagura.html",
+    "details": [
+      {
+        "label": "過去の初詣",
+        "value": "津南町議会だより2020年1月23日号に赤沢八幡宮の初詣掲載。当年の時間未確認。",
+        "source": {
+          "url": "https://www.town.tsunan.niigata.jp/uploaded/attachment/3051.pdf#page=1",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-jinjacho.jp/shrine_niigata/search.php?area=15482&keyword=&num=10&page=6",
+        "checked": "2026-12-31",
+        "title": "新潟県神社庁 津南町の神社"
+      },
+      {
+        "url": "https://www.town.tsunan.niigata.jp/site/kanko/akasawakagura.html",
+        "checked": "2026-12-31",
+        "title": "津南町 赤沢神楽（赤沢八幡社）"
+      }
+    ]
+  },
+  {
+    "id": "sado-uga",
+    "name": "宇賀神社",
+    "municipality": "佐渡市",
+    "address": "佐渡市両尾114",
+    "officialUrl": "https://niigata-kankou.or.jp/spot/detail_9964.html",
+    "lat": 38.0691514,
+    "lon": 138.5112713,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_9964.html",
+      "checked": "2026-12-31"
+    },
+    "details": [
+      {
+        "label": "例年の参拝者数",
+        "value": "約5,000人（対象年・集計期間の記載なし）",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_9964.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "通常の交通・駐車場",
+        "value": "両津港から車20分、駐車場なし（県観光協会掲載）。",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_9964.html",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "問い合わせ",
+        "value": "佐渡観光案内所 0259-27-5000",
+        "source": {
+          "url": "https://niigata-kankou.or.jp/spot/detail_9964.html",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_9964.html",
+        "checked": "2026-12-31",
+        "title": "にいがた観光ナビ 宇賀神社"
+      }
+    ]
+  },
+  {
+    "id": "sado-watatsu",
+    "name": "度津神社",
+    "municipality": "佐渡市",
+    "address": "佐渡市羽茂飯岡550-4",
+    "officialUrl": "https://www.visitsado.com/spot/detail0126/",
+    "phone": "0259-88-2030",
+    "lat": 37.8602416,
+    "lon": 138.3306487,
+    "locationSource": {
+      "url": "https://niigata-kankou.or.jp/spot/detail_8800.html",
+      "checked": "2026-12-31"
+    },
+    "details": [
+      {
+        "label": "初詣",
+        "value": "佐渡観光交流機構の初詣スポット。時間は当年未確認。",
+        "source": {
+          "url": "https://www.visitsado.com/spot/detail0126/",
+          "checked": "2026-12-31"
+        }
+      },
+      {
+        "label": "通常の交通・駐車場",
+        "value": "小木港から車約15分、駐車場20台。年末年始の運用は未確認。",
+        "source": {
+          "url": "https://www.visitsado.com/spot/detail0126/",
+          "checked": "2026-12-31"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://niigata-kankou.or.jp/spot/detail_8800.html",
+        "checked": "2026-12-31",
+        "title": "にいがた観光ナビ 度津神社"
+      },
+      {
+        "url": "https://www.visitsado.com/spot/detail0126/",
+        "checked": "2026-12-31",
+        "title": "佐渡観光ナビ 度津神社"
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 390" role="img" aria-labelledby="title"><title id="title">公式情報から参拝予定を算出する仕組み</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#203a3a" stroke-width="1"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10z" fill="#f5a640"/></marker></defs>
+<rect width="940" height="390" fill="#111b1d"/><rect width="940" height="390" fill="url(#grid)"/><g font-family="sans-serif">
+<text x="32" y="48" fill="#f5a640" font-size="27" font-weight="700">SOURCE → VERIFIED RECORD → TIME &amp; MAP</text><text x="32" y="74" fill="#a6c8c1" font-size="14">一次資料のみ / 年次JSON / JST / 照合できた座標のみ</text>
+<g stroke="#4c7069" fill="#142426" stroke-width="2"><rect x="30" y="108" width="240" height="200" rx="5"/><rect x="350" y="108" width="240" height="200" rx="5"/><rect x="670" y="108" width="240" height="200" rx="5"/></g>
+<g fill="#7dc6b5" font-size="15" font-weight="bold"><text x="48" y="138">01 / SOURCE</text><text x="368" y="138">02 / SEASON DATA</text><text x="688" y="138">03 / DISPLAY</text></g>
+<g fill="#eef2e5" font-size="17"><text x="48" y="173">神社・自治体・観光協会</text><text x="48" y="205">当年の参拝／授与所</text><text x="48" y="237">歴史的な人出と年</text><text x="48" y="269">座標・出典URL・確認日</text><text x="368" y="173">2026-2027/spots.json</text><text x="368" y="205">日付付き時間区間</text><text x="368" y="237">参拝と催しを区別</text><text x="368" y="269">不明値は省略</text><text x="688" y="173">現在時刻と区間を比較</text><text x="688" y="205">今夜フィルター</text><text x="688" y="237">確認済み位置を地図へ</text><text x="688" y="269">出典へ直接リンク</text></g>
+<g stroke="#f5a640" stroke-width="3" marker-end="url(#arr)"><path d="M275 208H340"/><path d="M595 208H660"/></g><text x="32" y="355" fill="#f5a640" font-size="18">UNKNOWN ≠ OPEN　/　イベント時刻 ≠ 参拝時間　/　歴史的な人出 ≠ 現在の混雑</text>
+</g></svg>

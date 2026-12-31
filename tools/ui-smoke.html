@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>二年参りマップ UI smoke</title><style>body{font:14px system-ui;background:#131b1b;color:#ededdf}pre{white-space:pre-wrap}iframe{display:block;height:800px;border:1px solid #63817d;max-width:none;}#result{font-size:1.25rem;font-weight:bold;color:#a3e6af}</style><h1>UI smoke / 320・390・1360px</h1><p id="result">実行中…</p><pre id="log"></pre><div id="frames"></div><script src="../time.js"></script><script>
+const log=document.querySelector('#log'),result=document.querySelector('#result');let pass=0,fail=0;
+const check=(ok,msg)=>{log.textContent+=(ok?'PASS ':'FAIL ')+msg+'\n';ok?pass++:fail++};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function run(w,spots){
+let f=document.createElement('iframe');f.width=w;f.title=w+'px';f.src='../?v=ui-20261231';document.querySelector('#frames').append(f);await new Promise(r=>f.onload=r);
+const d=f.contentDocument,g=id=>d.getElementById(id),event=(id,type)=>g(id).dispatchEvent(new Event(type,{bubbles:true})),p=w+'px ';
+for(let i=0; i<120&&d.body.dataset.ready!=='true';i++)await sleep(100);
+check(d.body.dataset.ready==='true',p+'loaded');
+check(d.body.dataset.area==='新発田市'&&g('municipality').value==='新発田市',p+'default Shibata');
+check(g('municipality').options.length===31,p+'30 municipalities plus all');
+check(d.documentElement.scrollWidth<=w,p+'no horizontal overflow');
+check(g('countdown').textContent!=='--:--:--'&&g('nowJst').textContent.includes('JST'),p+'JST countdown');
+check(d.querySelectorAll('.card').length===spots.filter(s=>s.municipality==='新発田市').length,p+'Shibata list');
+g('municipality').value='all';event('municipality','change');
+check(d.querySelectorAll('.card').length===spots.length,p+'all spots');
+check(d.documentElement.scrollWidth<=w,p+'all no overflow');
+g('tonight').click();
+check(g('tonight').getAttribute('aria-pressed')==='true',p+'tonight toggle');
+check(d.querySelectorAll('.card').length===spots.filter(NinenTime.tonight).length,p+'tonight only verified interval');
+check([...d.querySelectorAll('.card')].every(c=>spots.filter(NinenTime.tonight).some(s=>s.id===c.dataset.id)),p+'no inferred night schedule');
+g('tonight').click();
+g('search').value='___NO_HIT___';event('search','input');check(d.querySelectorAll('.card').length===0&&!!d.querySelector('.empty a'),p+'empty search with official source');
+g('reset').click();check(g('search').value===''&&g('municipality').value==='新発田市'&&g('tonight').getAttribute('aria-pressed')==='false',p+'reset all');
+const card=d.querySelector('.card');if(card){const summary=card.querySelector('summary');summary?.click();check(!!card.querySelector('.details[open] .sources a'),p+'details/source toggle');check(!!card.querySelector('a[href^="https://www.google.com/maps/search"]'),p+'external map');}
+check(d.documentElement.scrollWidth<=w,p+'reset no overflow');
+g('municipality').value='新潟市';event('municipality','change');check(d.body.dataset.area==='新潟市',p+'city switch');
+check(new URL(f.contentWindow.location.href).searchParams.get('area')==='新潟市',p+'shareable city URL');
+g('reset').click();
+}
+(async()=>{try{let r=await fetch('../data/2026-2027/spots.json?v=ui-20261231');if(!r.ok)throw Error('dataset HTTP '+r.status);let raw=await r.json(),spots=Array.isArray(raw)?raw:raw.spots;for(const w of [320,390,1360]){try{await run(w,spots);}catch(e){check(false,w+'px '+e.message);}}}catch(e){check(false,e.message);}result.textContent=pass+' passed / '+fail+' failed';document.body.dataset.fail=fail;})();
+</script>
