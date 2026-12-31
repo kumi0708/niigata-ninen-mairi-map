@@ -6,6 +6,10 @@
 
 ![公式資料から地図・時刻判定までの流れ](docs/images/data-flow.svg)
 
+## 実際の画面（2026年12月31日）
+
+![新発田のPC・スマートフォン公開画面](docs/images/browser-captures.svg)
+
 ## できること
 
 - 県内30市町村の選択、神社・寺院名や住所の検索、県全域表示。
@@ -48,7 +52,7 @@ python -m http.server 8000
 python tools/validate-data.py
 ```
 
-`node tools/test-time.js` の17項目が合格（年越し境界、今夜の重複判定、未確認、終日参拝、カウントダウン）。320/390/1360pxの公開UI検証は `tools/ui-smoke.html` で実行可能。
+`node tools/test-time.js` の17項目が合格（年越し境界、今夜の重複判定、未確認、終日参拝、カウントダウン）。公開UI検証（320/390/1360px）**54 / 54 合格**。新発田初期表示、全52件、夜間のみ4件、検索・出典・市町村切替・横溢れを検証。`tools/ui-smoke.html` で再実行可能。
 
 ## 次年度更新
 
