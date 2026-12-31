@@ -6,6 +6,10 @@ An unofficial New Year pilgrimage map for Niigata Prefecture. *Ninen-mairi* refe
 
 ![Data verification pipeline](docs/images/data-flow.svg)
 
+## Actual browser screenshots (December 31, 2026)
+
+![Desktop and mobile views of the Shibata map](docs/images/browser-captures.svg)
+
 ## Features
 
 - Filter by municipality or search by name and address; see verified points on a Leaflet / Geospatial Information Authority of Japan basemap.
@@ -29,6 +33,6 @@ python -m http.server 8000
 python tools/validate-data.py
 ```
 
-All 17 time-logic tests pass: `node tools/test-time.js`. Browser smoke fixture: `tools/ui-smoke.html` at 320, 390 and 1360 px.
+All 17 time-logic tests pass: `node tools/test-time.js`. All **54 / 54** published browser checks passed at 320, 390 and 1360 px. The fixture is `tools/ui-smoke.html`.
 
 Built with HTML/CSS/JavaScript, local Leaflet (license in `vendor/LICENSE-Leaflet.txt`), GSI tiles, annual JSON, and UTC-offset-aware timestamps displayed in JST. Check official information before visiting. The data does not prove actual availability, parking spaces, or late-night public transit. Sources retain their respective terms and copyrights.
